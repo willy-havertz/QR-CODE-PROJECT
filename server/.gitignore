@@ -1,0 +1,62 @@
+
+node_modules/
+.pnpm-store/
+
+# pnpm debug/log (if created)
+pnpm-debug.log*
+.pnpm-debug.log*
+
+
+# Environment / secrets
+.env
+.env.local
+.env.*.local
+.secrets/
+secrets.json
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+
+# Runtime files
+pids/
+*.pid
+*.pid.lock
+*.seed
+
+# Build / output
+dist/
+build/
+out/
+lib/
+
+# Coverage / test reports
+coverage/
+.nyc_output/
+jest-results.json
+
+# Temporary / cache
+tmp/
+temp/
+.cache/
+*.tmp
+*.swp
+*.bak
+*.orig
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / editor
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+
+# Misc
+*.log.*
+*.local
